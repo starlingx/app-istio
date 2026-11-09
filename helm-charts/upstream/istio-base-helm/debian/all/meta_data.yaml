@@ -1,10 +1,10 @@
 ---
 debname: istio-base-helm
-debver: 1.29-2
+debver: 1.31-4
 dl_path:
-  name: helm-charts-istio-base-1.29.2.tar.gz
-  url: https://storage.googleapis.com/istio-release/releases/1.29.2/helm/base-1.29.2.tgz
-  sha256sum: d91cb59b82612dd35949233613b015e7eb7bd787871368d7db9a85c45b82237b
+  name: helm-charts-istio-base-1.31.4.tar.gz
+  url: https://blob.istio.io/istio-release/releases/1.31.4/helm/base-1.31.4.tgz
+  sha256sum: 0d02cd6151cb18cc8f32cef7e460f387e2e1f26badb5e628759749790b35004f
 src_files:
   - files/Makefile
 revision:

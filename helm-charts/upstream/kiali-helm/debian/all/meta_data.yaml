@@ -1,10 +1,10 @@
 ---
 debname: kiali-helm
-debver: 2.24-1
+debver: 2.34-1
 dl_path:
-  name: helm-charts-kiali-2.24.0.tar.gz
-  url: https://github.com/kiali/helm-charts/archive/refs/tags/v2.24.0.tar.gz
-  sha256sum: f4c09f885dda9b2620bbab02816492435618a6ba83b2a807c380b845a85c7962
+  name: helm-charts-kiali-2.34.1.tar.gz
+  url: https://github.com/kiali/helm-charts/archive/refs/tags/v2.34.1.tar.gz
+  sha256sum: cbab5f4893a4136b3656e610db98c6f343c6e047d7a5014c10d1db3e5c505b6c
 revision:
   dist: $STX_DIST
   stx_patch: 0

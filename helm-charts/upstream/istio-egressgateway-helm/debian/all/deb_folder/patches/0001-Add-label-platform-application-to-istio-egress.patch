@@ -1,16 +1,16 @@
-From 1903d75b2c47db808b66a282bcaac697a4355334 Mon Sep 17 00:00:00 2001
+From 51162f9c1d874d97580d92c59dda5d4f46d08643 Mon Sep 17 00:00:00 2001
 From: Mateus Gianetti de Jesus <Mateus.GianettideJesus@windriver.com>
-Date: Thu, 30 Apr 2026 15:13:44 -0300
+Date: Fri, 6 Nov 2026 19:50:55 -0300
 Subject: [PATCH] Add-label-platform-application-to-istio-egress
 
 Signed-off-by: Mateus Gianetti de Jesus <Mateus.GianettideJesus@windriver.com>
 ---
  .../charts/gateways/istio-egress/templates/deployment.yaml      | 2 ++
- manifests/charts/gateways/istio-egress/values.yaml              | 2 +
+ manifests/charts/gateways/istio-egress/values.yaml              | 2 ++
  2 files changed, 4 insertions(+)
 
 diff --git a/manifests/charts/gateways/istio-egress/templates/deployment.yaml b/manifests/charts/gateways/istio-egress/templates/deployment.yaml
-index 5d41254..43162c4 100644
+index c766408..e6aaecf 100644
 --- a/manifests/charts/gateways/istio-egress/templates/deployment.yaml
 +++ b/manifests/charts/gateways/istio-egress/templates/deployment.yaml
 @@ -51,6 +51,7 @@ spec:
@@ -30,7 +30,7 @@ index 5d41254..43162c4 100644
  {{ toYaml $gateway.podAnnotations | indent 8 }}
  {{ end }}
 diff --git a/manifests/charts/gateways/istio-egress/values.yaml b/manifests/charts/gateways/istio-egress/values.yaml
-index 37145a0..d2f6677 100644
+index 4e63e11..be333f2 100644
 --- a/manifests/charts/gateways/istio-egress/values.yaml
 +++ b/manifests/charts/gateways/istio-egress/values.yaml
 @@ -106,6 +106,8 @@ _internal_defaults_do_not_set:

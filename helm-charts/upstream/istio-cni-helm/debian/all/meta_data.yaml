@@ -1,10 +1,10 @@
 ---
 debname: istio-cni-helm
-debver: 1.29-2
+debver: 1.31-4
 dl_path:
-  name: helm-charts-istio-cni-1.29.2.tar.gz
-  url: https://storage.googleapis.com/istio-release/releases/1.29.2/helm/cni-1.29.2.tgz
-  sha256sum: 93a1bb04518059d8f74025367a7c37d2581c0705e2a47bd1cca447ab86633b34
+  name: helm-charts-istio-cni-1.31.4.tar.gz
+  url: https://blob.istio.io/istio-release/releases/1.31.4/helm/cni-1.31.4.tgz
+  sha256sum: 5fb8196e5eb98983819eef8353b03eab1fac41f17f638db3aa40d65ed9a6e6e7
 src_files:
   - files/Makefile
 revision:

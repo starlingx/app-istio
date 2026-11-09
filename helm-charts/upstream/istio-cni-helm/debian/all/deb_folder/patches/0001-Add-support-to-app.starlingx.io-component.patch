@@ -1,16 +1,16 @@
-From 1f6d77f664e7b157527c9917d82fcf2abd02861d Mon Sep 17 00:00:00 2001
-From: mgianett <Mateus.GianettideJesus@windriver.com>
-Date: Thu, 30 Apr 2026 11:12:41 -0300
+From 6a0f2e5c2aa8ea6f92af60f8627fa61f09a6c798 Mon Sep 17 00:00:00 2001
+From: Mateus Gianetti de Jesus <Mateus.GianettideJesus@windriver.com>
+Date: Fri, 6 Nov 2026 19:50:40 -0300
 Subject: [PATCH] Add-support-to-app.starlingx.io-component
 
-Signed-off-by: mgianett <Mateus.GianettideJesus@windriver.com>
+Signed-off-by: Mateus Gianetti de Jesus <Mateus.GianettideJesus@windriver.com>
 ---
  templates/daemonset.yaml | 2 ++
- values.yaml              | 2 +
+ values.yaml              | 2 ++
  2 files changed, 4 insertions(+)
 
 diff --git a/templates/daemonset.yaml b/templates/daemonset.yaml
-index f8addb8..666c13c 100644
+index ea7ab9e..366a766 100644
 --- a/templates/daemonset.yaml
 +++ b/templates/daemonset.yaml
 @@ -46,6 +46,7 @@ spec:
@@ -21,19 +21,19 @@ index f8addb8..666c13c 100644
          {{ with .Values.podLabels -}}{{ toYaml . | nindent 8}}{{ end }}
        annotations:
          sidecar.istio.io/inject: "false"
-@@ -60,6 +61,7 @@ spec:
-         # securityContext which is otherwise preferred.
-         container.apparmor.security.beta.kubernetes.io/install-cni: unconfined
+@@ -63,6 +64,7 @@ spec:
+         {{- end }}
+         checksum/cni-config: {{ include (print $.Template.BasePath "/configmap-cni.yaml") . | sha256sum }}
          # Custom annotations
 +        configchecksum: {{ .Values.component | quote | sha256sum }}
          {{- if .Values.podAnnotations }}
  {{ toYaml .Values.podAnnotations | indent 8 }}
          {{- end }}
 diff --git a/values.yaml b/values.yaml
-index 4979599..56159f9 100644
+index 6c63931..69123f5 100644
 --- a/values.yaml
 +++ b/values.yaml
-@@ -202,3 +202,5 @@ _internal_defaults_do_not_set:
+@@ -207,3 +207,5 @@ _internal_defaults_do_not_set:
  
    # A `key: value` mapping of environment variables to add to the pod
    env: {}
